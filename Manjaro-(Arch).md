@@ -45,11 +45,7 @@ Check:- `dotnet --info` reports
 
 Install `mono-msbuild` and `mono-msbuild-sdkresolver` from the Official (Community) Repository. This also installs the Roslyn compiler (needed by the dotdevelop build scripts) into `/usr/lib/mono/msbuild/Current/bin/Roslyn`   
     
-<<<<<<< HEAD
 NB The current version (16.10.1) of the Arch `mono-msbuild` package is broken.  See below for a patch to fix this.  
-=======
-NB The current version (16.10.1) of the Arch `mono-msbuild` package is broken.  See **msbuild-16.10_fix** for a patch to fix this.  
->>>>>>> 050020250edc433c4426a18c7d428cdb03777281
 
 FSharp is now only available from the Archlinux AUR (https://aur.archlinux.org/packages/fsharp-mono-bin)  
 Edit the 'msbuild-stable' dependency in PKGBUILD to 'msbuild' and install in the usual way  
@@ -75,11 +71,7 @@ This builds with no errors, and dotdevelop can be run from the MonoDevelop.exe b
   
 **msbuild-16.10_fix**  
   
-<<<<<<< HEAD
-The `System.Reflection.Metadata.dll` in the Arch package is outdated, and the latest 5.0.0.0 version is required.  Thanks to some forensic debugging work by the KSP-CKAN/CKAN team (see https://github.com/KSP-CKAN/CKAN/issues/3361) the following patch (many thanks, @HebaruSa et all) will extract that version from the debian package and copy it to `/usr/lib/mono/4.5` to fix this.  
-=======
-The `System.Reflection.Metadata.dll` in the Arch package is outdated, and the latest 5.0.0.0 version is required.  Thanks to some forensic debugging work by the KSP-CKAN/CKAN team (see https://github.com/KSP-CKAN/CKAN/issues/3361) the following patch (many thanks, guys!) will extract that version from the debian package and copy it to `/usr/lib/mono/4.5` to fix this.  
->>>>>>> 050020250edc433c4426a18c7d428cdb03777281
+The `System.Reflection.Metadata.dll` in the Arch package is outdated, and the latest 5.0.0.0 version is required.  Thanks to some forensic debugging work by the KSP-CKAN/CKAN team (see https://github.com/KSP-CKAN/CKAN/issues/3361) the following patch (many thanks, @HebaruSan et all) will extract that version from the debian package and copy it to `/usr/lib/mono/4.5` to fix this.  
   
     mkdir -p /tmp/mono-deb
     cd /tmp/mono-deb
