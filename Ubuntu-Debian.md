@@ -1,7 +1,9 @@
 
-### Linux Mint Setup
-Linux Mint is a popular Ubuntu derivative, but the following notes should apply to any Ubuntu (APT) distribution.
-A clean minimal install to a virtual machine has been used (tested with both VirtualBox 6.1.16 and VMware 16.0.0). The instructions below follow the Continuous Integration (CI) workflow  (https://github.com/dotdevelop/dotdevelop/blob/main/.github/workflows/monodevelop.yml) which is based on Ubuntu 20.04 (LTS).  
+### Ubuntu/Debian/Mint Setup
+Ubuntu is one of the most popular Debian derivatives, but the following notes should apply to any APT-based distribution.  
+They have been tested on Debian 10/11, Ubuntu 20.04 (LTS), Ubuntu 21.04, and Linux Mint, using a minimal install in each case.  
+
+The instructions below follow the Continuous Integration (CI) workflow  (https://github.com/dotdevelop/dotdevelop/blob/main/.github/workflows/monodevelop.yml) which is based on Ubuntu 20.04 (LTS).  
 
 Update all system packages before installing additional software  
     `sudo apt-get upgrade`
@@ -38,7 +40,7 @@ As a check, `dotnet --info` prints:-
  ### Install mono ###    
 The latest version of mono, which includes msbuild and Roslyn, is in the preview-focal repo  
 Go to the mono project preview download website (https://www.mono-project.com/download/preview)  
-Follow the instructions given there (repeated here, but check for any changes)  
+Follow the instructions given there (repeated here, but check for any recent changes)  
 
     sudo apt install gnupg ca-certificates  
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF  
@@ -62,11 +64,11 @@ Install nuget, fsharp,gtk-sharp2 and libglade2.0-cil-dev (all of which have mono
 Install the `build-essential` package  
    `sudo apt-get install build-essential`
   
-Additional developer packages are also required  
+and the following developer packages  
    `sudo apt-get install git autotools-dev autoconf automake cmake intltool`
     
 This should be all that is required to build DotDevelop, so, for a 'clean' download from GitHub and
-a build of the current ``main`` branch of dotdevelop, run the following script from a convenient directory (eg `~/build`)  
+a build of the current `main` branch of dotdevelop, run the following script from a convenient directory (eg `~/build`)  
 
     #!/bin/sh
     target=dotdevelop
@@ -76,10 +78,8 @@ a build of the current ``main`` branch of dotdevelop, run the following script f
     ./configure --profile=gnome
     make
     
-This should build with no errors, and dotdevelop can be run from the MonoDevelop.exe binary that is produced.  
+This should build with warnings but no errors, and dotdevelop can be run from the MonoDevelop.exe binary that is produced.  
   
     cd ~/build/dotdevelop/main  
     mono ./build/bin/MonoDevelop.exe --no-redirect  
-    
-
-
+  
