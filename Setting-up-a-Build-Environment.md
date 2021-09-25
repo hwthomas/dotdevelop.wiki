@@ -26,7 +26,7 @@ Dotdevelop uses Github Actions to implement a Continuous Integration (CI) workfl
 
 Until this time, the following detailed pages are provided for setting up the build environment for each distribution.  
 
- * [[Ubuntu Debian]]  
+ * [[Ubuntu (Debian)]]  
 
  * [[Manjaro (Arch)]]  
 

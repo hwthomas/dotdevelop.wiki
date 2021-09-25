@@ -1,7 +1,7 @@
 
 ### Ubuntu/Debian/Mint Setup
 Ubuntu is one of the most popular Debian derivatives, but the following notes should apply to any APT-based distribution.  
-They have been tested on Debian 10/11, Ubuntu 20.04 (LTS), Ubuntu 21.04, and Linux Mint, using a minimal install in each case.  
+They have been tested on Debian 10, Debian 11, Ubuntu 20.04 (LTS), Ubuntu 21.04, and Linux Mint, using a minimal install in each case.  
 
 The instructions below follow the Continuous Integration (CI) workflow  (https://github.com/dotdevelop/dotdevelop/blob/main/.github/workflows/monodevelop.yml) which is based on Ubuntu 20.04 (LTS).  
 
@@ -13,9 +13,9 @@ Now install the extra packages required for a DotDevelop build environment.
 Get dotnet from (https://docs.microsoft.com/en-gb/dotnet/core/install/linux).  Select the architecture you need, and follow the instructions to  install the current .NET SDK and Runtimes.  Currently (Sep 2021) dotdevelop will *build* with .Net 5.0 host, sdk and runtime installed, but will not run/debug user programs under .Net 5.0. Consequently, use .Net 3.1 as the highest sdk version.  Edit the command line to version 3.1 before running the final install command:-  
    `sudo apt-get install -y dotnet-sdk-3.1`    
 
-As a check, `dotnet --info` prints:-  
+As a check, `dotnet --info` prints:-   
 
-   .NET Core SDK (reflecting any global.json):
+    .NET Core SDK (reflecting any global.json):
      Version:   5.0.401
      Commit:    4bef5f3dbf
 
@@ -37,8 +37,9 @@ As a check, `dotnet --info` prints:-
       Microsoft.AspNetCore.App 3.1.19 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
       Microsoft.NETCore.App 3.1.19 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
 
+
  ### Install mono ###    
-The latest version of mono, which includes msbuild and Roslyn, is in the preview-focal repo  
+The latest version of mono, which includes msbuild and Roslyn, is in the **preview-focal** repo  
 Go to the mono project preview download website (https://www.mono-project.com/download/preview)  
 Follow the instructions given there (repeated here, but check for any recent changes)  
 
@@ -78,7 +79,7 @@ a build of the current `main` branch of dotdevelop, run the following script fro
     ./configure --profile=gnome
     make
     
-This should build with warnings but no errors, and dotdevelop can be run from the MonoDevelop.exe binary that is produced.  
+This should build (with warnings but no errors), and dotdevelop can be run from the MonoDevelop.exe binary that is produced.  
   
     cd ~/build/dotdevelop/main  
     mono ./build/bin/MonoDevelop.exe --no-redirect  
