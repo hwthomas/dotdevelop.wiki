@@ -5,7 +5,7 @@ Update all system packages before installing additional software
   
 Now install the extra packages required for a DotDevelop build environment.
 
-Get dotnet from (https://docs.microsoft.com/en-gb/dotnet/core/install/linux). Select the architecture you need, and follow the instructions to install the current .NET SDK and Runtimes. Currently (Sep 2021) dotdevelop will *build* with .Net 5.0 host, sdk and runtime installed, but will not run/debug user programs under .Net 5.0 except in certain circumstances. Consequently, install dotnet-sdk-5.0, but also install dotnet-sdk-3.1 as well. eg:-  
+Get dotnet from (https://docs.microsoft.com/en-gb/dotnet/core/install/linux). Select the architecture you need, and follow the instructions to install the current .NET SDK and Runtimes. Currently (Nov 2021) dotdevelop will *build* with .Net 5.0 host, sdk and runtime installed, but will not run/debug user programs under .Net 5.0 except in certain circumstances. Consequently, install dotnet-sdk-5.0, but also install dotnet-sdk-3.1 as well. eg:-  
     `sudo dnf install -y dotnet-sdk-5.0`   
     `sudo dnf install -y dotnet-sdk-3.1`   
 
