@@ -35,6 +35,6 @@ Until this time, the following detailed pages are provided for setting up the bu
 
  * [[CentOS (Fedora)]]  
  
-Once running, DotDevelop will load a separate copy of itself which can then be debugged. It saves time if this separate copy is built using the standard `make` script, and set the DotDevelop Global `Project=>Build` option so that projects can be run without first being built.  Otherwise, the internal `Build` command seems to build more than is strictly necessary.
+Once running, DotDevelop will load a separate copy of itself which can then be debugged. It saves time if this separate copy is built using the standard `make` script. Also, set the DotDevelop Global `Project=>Build` option so that projects can be run without first being built.  Otherwise, the internal `Build` command seems to build more than is strictly necessary.
 
 
