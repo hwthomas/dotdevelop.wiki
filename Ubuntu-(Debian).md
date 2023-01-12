@@ -9,13 +9,11 @@ Update all system packages before installing additional software
 
 Now install the extra packages required for a DotDevelop build environment.  
 
-Get dotnet from (https://docs.microsoft.com/en-gb/dotnet/core/install/linux).  Select the architecture you need, and follow the instructions to  install the current .NET SDK and Runtimes.  Currently (Jan 2023) dotdevelop will build and run with up to net6.0 installed eg:-  
+Get dotnet from (https://docs.microsoft.com/en-gb/dotnet/core/install/linux).  Select the architecture you need, and follow the instructions to  install the current .NET SDK and Runtimes.  Currently (Jan 2023) dotdevelop will build and run with up to net6.0 installed, so, for example (if all .netcore Sdks are required) -  
 
     sudo apt-get install -y dotnet-sdk-6.0  
     sudo apt-get install -y dotnet-sdk-5.0  
     sudo apt-get install -y dotnet-sdk-3.1  
-
-if all netcore sdks are required
 
 As a check, `dotnet --info` prints:-   
 
@@ -32,7 +30,7 @@ As a check, `dotnet --info` prints:-
     
     global.json file:
       Not found
-
+    
     Host:
       Version:      6.0.11
       Architecture: x64
@@ -42,7 +40,7 @@ As a check, `dotnet --info` prints:-
       3.1.425 [/usr/share/dotnet/sdk]
       5.0.408 [/usr/share/dotnet/sdk]
       6.0.403 [/usr/share/dotnet/sdk]
-
+    
     .NET runtimes installed:
       Microsoft.AspNetCore.App 3.1.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
       Microsoft.AspNetCore.App 5.0.17 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
