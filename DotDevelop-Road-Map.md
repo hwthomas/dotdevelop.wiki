@@ -19,9 +19,9 @@
  - d	- when starting to debug a project, it still reports that something has changed, even if it has just built successfully
 
 ### 2 - Plan a route to upgrade Gtk2 to Gtk3 (using GtkSharp)
- -  much of the existing GUI code uses Xwt, and as Xwt runs as a 'Guest', both Gtk3 and Xwt (with the Gtk3 backend) can co-exist (at least for now)
+ -  much of the existing GUI code uses Xwt, and as Xwt runs as a 'Guest', both Gtk3 and Xwt (using Gtk3 backend) can co-exist (at least for now)
 
-### 3 - Update to later/latest versions of submodules and replace with nuget packages where possible
+### 3 - Update to latest versions of submodules and replace with nuget packages where possible
 
 ### 4 - Rewrite IDE interfaces to clean up and improve the present codebase
  - Gradually rewrite the interfaces between the User and the various Integrated Packages (MSBuild, Nuget, Version Control, GUI Designer, etc).  
