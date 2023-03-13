@@ -25,7 +25,7 @@
 
 ### 4 - Rewrite IDE interfaces to clean up and improve the present codebase
  - Gradually rewrite the interfaces between the User and the various Integrated Packages (MSBuild, Nuget, Version Control, GUI Designer, etc).  
- - Only the Public API's of each package should be used, whereas at present parallel (and out-of-date) implementations exist in the DotDevelop codebase (which in many cases uses Reflection to override visibility issues!)
+ - Only the Public API's of each package should be used, whereas at present parallel (and out-of-date) implementations exist in the DotDevelop codebase (which in many cases uses Reflection to override visibility issues)
 
 ### 5 - Create a Code map/up-to-date documentation for new contributors
 -  essential to attract new developers, as the current codebase is very large
