@@ -3,7 +3,7 @@
 
 ## Current Project Status (Mar 2023)
   
-- DotDevelop will now load, build and debug netcore3.1, netcore5.0, and netcore6.0 programs using the Samsung NetCoreDbg debugger
+- DotDevelop will now load, build and debug .net3.1, .net5.0, and .net6.0 programs using the Samsung NetCoreDbg debugger
 - The original MonoDevelop editor is used throughout (but can be slow and erratic - see 1(c) below)
 - more real-world testing is required to determine the limits of the package (though only DotDevelop has been used for all the debugging and progress so far, which is encouraging)
 
@@ -13,13 +13,13 @@
 ## Areas for further development  
 
 ### 1 - Stabilise and Consolidate existing code
- - a	- fix build warnings (ideally 0 warnings, 0 errors)
+ - a	- fix build warnings (ideally 0 errors, 0 warnings)
  - b	- add tests for the netcore 5.0+ fixes in the DotDevelop code
  - c	- decide on the vs-editor-api : fix or remove completely, and sort out all current run-time exceptions
- - d	- when starting to debug a project, it still reports that something has changed, even if it has just built successfully
+ - d    - should development be confined to linux only (no work on Win and Mac builds has been done to date)
 
 ### 2 - Plan a route to upgrade Gtk2 to Gtk3 (using GtkSharp)
- -  much of the existing GUI code uses Xwt, and as Xwt runs as a 'Guest', both Gtk3 and Xwt (using Gtk3 backend) can co-exist (at least for now)
+ -  much of the existing GUI code uses Xwt, and as Xwt runs as a 'Guest', both Gtk3 and Xwt (with Gtk3 backend) can co-exist initially
 
 ### 3 - Update to latest versions of submodules and replace with nuget packages where possible
 
