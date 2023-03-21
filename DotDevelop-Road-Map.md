@@ -27,6 +27,6 @@
  - Only the Public API's of each package should be used, whereas at present parallel (and out-of-date) implementations exist in the DotDevelop codebase (which in many cases uses Reflection to override visibility issues)
 
 ### 5 - Create a Code map/up-to-date documentation for new contributors
--  this is essential for new developers, as the current codebase is *very* large
+-  essential for new developers, as the current codebase is *very* large
 
 
